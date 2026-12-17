@@ -1,0 +1,11 @@
+system,states,kept,hinf_error_grid,bound_2sum_discarded_hsv,step_rmse_over_peak,sim_time_full_ms,sim_time_reduced_ms,speedup
+WSCC 9-bus,5,2,0.3049,0.61789,0.70311,222.625,160.55673,1.38658
+WSCC 9-bus,5,3,0.13644,0.31108,0.00404,222.625,177.62217,1.25336
+WSCC 9-bus,5,4,0.15536,0.15537,0.29152,222.625,204.1995,1.09023
+"New England 39-bus, assumed machine data",19,4,0.162,0.57131,0.77301,711.72857,228.57637,3.11375
+"New England 39-bus, assumed machine data",19,6,0.05744,0.35153,0.1543,711.72857,308.71137,2.30548
+"New England 39-bus, assumed machine data",19,8,0.0553,0.23873,0.13254,711.72857,331.2521,2.1486
+"New England 39-bus, assumed machine data",19,10,0.03279,0.14818,0.00166,711.72857,405.3244,1.75595
+"IEEE 118-bus, assumed machine data",107,10,0.05764,0.81135,0.59485,9349.89493,639.95313,14.61028
+"IEEE 118-bus, assumed machine data",107,20,0.03136,0.39137,0.263,9349.89493,1066.76833,8.76469
+"IEEE 118-bus, assumed machine data",107,30,0.01482,0.1346,0.03241,9349.89493,2195.2053,4.25923
