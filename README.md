@@ -72,3 +72,5 @@ python scripts/06_summary.py
 python scripts/04_part_b_reduction.py
 pytest
 ```
+
+Code: MIT licence. Data keep the licences of their sources.
